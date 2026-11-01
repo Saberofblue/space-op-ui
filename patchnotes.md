@@ -1,3 +1,7 @@
+## v14.0.3
+
+- Character creator: the culture, hook and attitude descriptions on the Background tab are readable again. The system's own theme paints them black for its light panels, which on this theme's dark window made them vanish; they now take the theme's text colour.
+
 ## v14.0.2
 
 - Under a non-default Star Wars FFG system id (e.g. starwarsffg_sandbox) the theme now also re-scopes the rules written against the system's own sheet class, so character and item sheets get the full theme (readable text on dark panels) instead of a half-applied one.

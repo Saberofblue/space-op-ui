@@ -5284,6 +5284,12 @@ input[type="range"]:not(:disabled)::-webkit-slider-thumb:hover {
   color: var(--red-light) !important;
   text-shadow: var(--text-shadow);
 }
+/* The system's own theme paints the wizard's background, culture, hook and attitude descriptions
+   black for its light panels; on this theme's dark window that text vanished. */
+.starwarsffg.wizard .description,
+.starwarsffg.wizard .background-container .description {
+  color: var(--pfui-main-color) !important;
+}
 
 /* ------------------------------------------------------------------ */
 /* Canvas speech bubbles                                               */
